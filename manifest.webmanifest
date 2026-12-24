@@ -1,0 +1,17 @@
+{
+  "name": "Voxa",
+  "short_name": "Voxa",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0a12",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "voxa-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
